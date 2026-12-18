@@ -1,0 +1,6 @@
+{
+  "name": "Studio 3D",
+  "description": "Mobile 3D modeling, sculpting, rigging, Python scripting, and rendering studio with OBJ, glTF, GLB, and FBX support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
